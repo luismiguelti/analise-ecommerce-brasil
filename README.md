@@ -79,7 +79,7 @@ Os dados são **sintéticos**, gerados programaticamente com padrões baseados e
 
 ## 👤 Autor
 
-**[Seu Nome]**
+**Luis Miguel**
 [LinkedIn](https://www.linkedin.com/in/dev-luis-miguel-xz/l) · [GitHub](https://github.com/luismiguelti)
 
 ---
