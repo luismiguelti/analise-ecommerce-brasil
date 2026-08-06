@@ -1,6 +1,6 @@
 # =============================================================================
 #  Análise Exploratória de Dados — E-commerce Brasileiro (2023–2024)
-#  Autor: [Seu Nome]  |  LinkedIn: [seu perfil]
+#  Autor: Luis Miguel C. Silva  |  LinkedIn: https://www.linkedin.com/in/dev-luis-miguel-xz
 # =============================================================================
 #  Bibliotecas utilizadas:
 #    pandas  → manipulação de dados
