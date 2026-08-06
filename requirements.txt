@@ -1,4 +1,12 @@
+
+# Manipulação, limpeza e análise de dados
 pandas>=2.0.0
+
+# Computação numérica e estruturas matriciais
 numpy>=1.24.0
+
+# Geração de gráficos e visualizações
 matplotlib>=3.7.0
+
+# Visualizações estatísticas avançadas
 seaborn>=0.12.0
