@@ -1,12 +1,24 @@
 # 📊 Análise de E-commerce Brasileiro — 2023/2024
 
-Projeto de **Análise Exploratória de Dados (EDA)** simulando o comportamento de vendas de um e-commerce brasileiro ao longo de dois anos.
+## 🚀 Sobre o projeto
+
+Sempre tive interesse em entender como os dados podem ajudar empresas a tomarem decisões melhores. Pensando nisso, desenvolvi este projeto de **Análise Exploratória de Dados (EDA)** simulando o cenário de um e-commerce brasileiro durante os anos de **2023 e 2024**.
+
+A ideia foi transformar dados de pedidos em informações úteis para o negócio, analisando comportamento dos clientes, desempenho de vendas e oportunidades de melhoria.
 
 ---
 
 ## 🎯 Objetivo
 
-Extrair insights de negócio a partir de dados de pedidos — identificando padrões de sazonalidade, categorias mais lucrativas, perfil regional dos clientes e indicadores de satisfação.
+O principal objetivo deste projeto foi explorar uma base de dados de vendas e responder algumas perguntas de negócio:
+
+* Quais períodos possuem maior volume de vendas?
+* Quais categorias geram mais receita?
+* Como os pedidos estão distribuídos pelo Brasil?
+* Qual o nível de satisfação dos clientes?
+* Quais clientes possuem maior valor ao longo do relacionamento (LTV)?
+
+Através dessas análises, busquei simular uma situação próxima da realidade de uma empresa utilizando dados para apoiar decisões estratégicas.
 
 ---
 
@@ -15,73 +27,120 @@ Extrair insights de negócio a partir de dados de pedidos — identificando padr
 ```
 analise-de-ecommerce
 │
-├── analise_ecommerce.py       # Script principal de análise
-├── dashboard_ecommerce.png    # Dashboard gerado automaticamente
-├── requirements.txt           # Dependências Python
-└── README.md                  # Este arquivo
+├── analise_ecommerce.py       # Código principal da análise
+├── dashboard_ecommerce.png    # Visualização dos principais indicadores
+├── requirements.txt           # Bibliotecas utilizadas
+└── README.md                  # Documentação do projeto
 ```
 
 ---
 
-## 🛠️ Tecnologias
+## 🛠️ Tecnologias utilizadas
 
-| Biblioteca   | Uso                            |
-|--------------|--------------------------------|
-| `pandas`     | Manipulação e agregação de dados |
-| `numpy`      | Geração de dados e cálculos    |
-| `matplotlib` | Criação do dashboard           |
-| `seaborn`    | Configuração de estilos        |
+| Tecnologia    | Aplicação                                   |
+| ------------- | ------------------------------------------- |
+| 🐼 Pandas     | Tratamento, organização e análise dos dados |
+| 🔢 NumPy      | Cálculos e geração de dados                 |
+| 📈 Matplotlib | Criação das visualizações                   |
+| 🎨 Seaborn    | Melhorias na apresentação dos gráficos      |
 
 ---
 
-## 🚀 Como Executar
+## ⚙️ Como executar o projeto
 
 ```bash
-# 1. Clone o repositório
+# Clone o repositório
 git clone https://github.com/luismiguelti/analise-ecommerce-brasil.git
+
+# Acesse a pasta do projeto
 cd analise-de-ecommerce
 
-# 2. Instale as dependências
+# Instale as dependências
 pip install -r requirements.txt
 
-# 3. Execute a análise
+# Execute a análise
 python analise_ecommerce.py
 ```
 
 ---
 
-## 📊 O que é Analisado
+## 📊 Análises realizadas
 
-- **Receita mensal** com destaque para sazonalidade (Black Friday / Natal)
-- **Receita por categoria** de produto
-- **Distribuição regional** dos pedidos
-- **Distribuição de avaliações** dos clientes
-- **Top 10 clientes** por Lifetime Value (LTV)
-- **KPIs gerais**: ticket médio, taxa de cancelamento, satisfação
+Durante o desenvolvimento, foram explorados diferentes indicadores:
 
----
+📌 **Vendas ao longo do tempo**
 
-## 💡 Principais Insights
+* Identificação de períodos de maior faturamento
+* Análise de sazonalidade em datas como Black Friday e Natal
 
-1. **Sazonalidade clara**: novembro e dezembro apresentam receita ~40% acima da média mensal
-2. **Moda lidera em volume**, mas **Eletrônicos** geram maior receita total
-3. **Sudeste concentra 52% dos pedidos**, reflexo da distribuição demográfica
-4. **72% das avaliações são 4★ ou 5★**, indicando boa satisfação geral
-5. **Taxa de cancelamento de ~10%** está dentro do benchmark de mercado
+📌 **Desempenho por categoria**
 
----
+* Comparação entre volume de vendas e receita gerada
 
-## 📌 Contexto
+📌 **Análise regional**
 
-Os dados são **sintéticos**, gerados programaticamente com padrões baseados em benchmarks do e-commerce brasileiro. O objetivo é demonstrar a aplicação de técnicas de EDA em um cenário de negócio real.
+* Distribuição dos pedidos por região do Brasil
 
----
+📌 **Experiência do cliente**
 
-## 👤 Autor
+* Avaliação das notas recebidas
+* Identificação do nível de satisfação
 
-**Luis Miguel**
-[LinkedIn](https://www.linkedin.com/in/dev-luis-miguel-xz/l) · [GitHub](https://github.com/luismiguelti)
+📌 **Indicadores de negócio**
+
+* Ticket médio
+* Taxa de cancelamento
+* Lifetime Value (LTV)
 
 ---
 
-*Projeto desenvolvido para portfólio. Fique à vontade para usar, adaptar e melhorar!*
+## 💡 Principais aprendizados e insights
+
+Durante a análise, alguns padrões importantes foram identificados:
+
+📈 **Sazonalidade nas vendas**
+
+* Novembro e dezembro apresentaram crescimento significativo de receita, impulsionados por períodos promocionais.
+
+🛒 **Categorias com diferentes comportamentos**
+
+* Algumas categorias possuem maior volume de vendas, enquanto outras possuem maior valor financeiro agregado.
+
+🌎 **Distribuição dos clientes**
+
+* A região Sudeste apresentou maior concentração de pedidos, refletindo características do mercado consumidor brasileiro.
+
+⭐ **Satisfação dos clientes**
+
+* A maioria das avaliações ficou entre 4 e 5 estrelas, indicando uma boa experiência geral.
+
+---
+
+## 📌 Sobre os dados
+
+Os dados utilizados neste projeto são **sintéticos**, criados através de geração programática seguindo padrões semelhantes aos encontrados em cenários reais de e-commerce.
+
+O objetivo é demonstrar habilidades em:
+
+* Análise exploratória de dados (EDA)
+* Manipulação de dados com Python
+* Criação de indicadores
+* Visualização de informações
+* Extração de insights de negócio
+
+---
+
+## 👨‍💻 Sobre mim
+
+Sou **Luis Miguel**, estudante de Engenharia de Software e apaixonado por tecnologia.
+
+Tenho buscado evoluir constantemente através de projetos práticos, explorando áreas como **Cloud Computing, DevOps, Dados e Desenvolvimento de Software**.
+
+Este projeto representa uma etapa da minha jornada para transformar conhecimento em soluções reais.
+
+🔗 LinkedIn: https://www.linkedin.com/in/dev-luis-miguel-xz/
+🔗 GitHub: https://github.com/luismiguelti
+
+---
+
+⭐ Se este projeto foi útil ou interessante, fique à vontade para deixar uma estrela no repositório!
