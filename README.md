@@ -24,14 +24,14 @@ Através dessas análises, busquei simular uma situação próxima da realidade 
 
 ## 📁 Estrutura do Projeto
 
-```
 analise-de-ecommerce
 │
-├── analise_ecommerce.py       # Código principal da análise
-├── dashboard_ecommerce.png    # Visualização dos principais indicadores
-├── requirements.txt           # Bibliotecas utilizadas
-└── README.md                  # Documentação do projeto
-```
+├── src
+│   └── analise_ecommerce.py       # Código principal da análise
+│
+├── requirements.txt               # Bibliotecas utilizadas
+│
+└── README.md                      # Documentação do projeto
 
 ---
 
